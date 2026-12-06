@@ -95,6 +95,6 @@ sequenceDiagram
 
 ## Planned Upgrades
 
-- [ ] Deploy virtualized **OPNsense / pfSense** gateway inside Proxmox VE for centralized VLAN routing and firewall policy management.
-- [ ] Integrate **Suricata / Zeek** IDS/NSM telemetry into Wazuh and Splunk for deep East–West and North–South traffic visibility.
-- [ ] Replicate network segmentation and identity governance patterns in **Microsoft Azure / Entra ID** (aligned with SC-300 & Terraform Infrastructure-as-Code).
+- [ ] Enable **Proxmox VE built-in Firewall (`pve-firewall`)** and strict `nftables` micro-segmentation rules between LXC zones (zero extra VM/RAM overhead on the Intel N100 host).
+- [ ] Forward **AdGuard Home** DNS query logs and host `auditd` / firewall logs for lightweight DNS threat hunting and anomaly detection.
+- [ ] Offload multi-subnet firewall, IDS, and identity governance labs to **Microsoft Azure / Entra ID** (aligned with SC-300 & Terraform Infrastructure-as-Code).
